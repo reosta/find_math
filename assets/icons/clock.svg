@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>clock</title>
+  <defs>
+    <filter id="r" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="35"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" scale="1.6"></feDisplacementMap>
+    </filter>
+  </defs>
+  <g filter="url(#r)">
+    <circle cx="64" cy="68" r="40"></circle>
+    <path d="M64 12 L64 22 M52 12 L76 12"></path>
+    <path d="M64 68 L64 40" stroke-width="5.5"></path>
+    <path d="M64 68 L86 78" stroke-width="5.5"></path>
+    <circle cx="64" cy="68" r="3" fill="currentColor" stroke="none"></circle>
+    <line x1="64" y1="32" x2="64" y2="36"></line>
+    <line x1="100" y1="68" x2="96" y2="68"></line>
+    <line x1="64" y1="104" x2="64" y2="100"></line>
+    <line x1="28" y1="68" x2="32" y2="68"></line></g>
+</svg>

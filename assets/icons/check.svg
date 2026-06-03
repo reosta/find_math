@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>check</title>
+  <defs>
+    <filter id="r" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="35"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" scale="1.6"></feDisplacementMap>
+    </filter>
+  </defs>
+  <g filter="url(#r)">
+    <path d="M22 64 L52 94 L106 32" stroke-width="9" fill="none"></path>
+    <path d="M28 60 L52 84 L100 36" opacity="0.3" fill="none"></path></g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>trophy</title>
+  <defs>
+    <filter id="r" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="42"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" scale="1.6"></feDisplacementMap>
+    </filter>
+  </defs>
+  <g filter="url(#r)">
+    <path d="M40 28 L88 28 L86 64 Q86 80 64 82 Q42 80 42 64 Z"></path>
+    <path d="M40 36 L26 36 Q22 36 22 44 Q22 56 38 60"></path>
+    <path d="M88 36 L102 36 Q106 36 106 44 Q106 56 90 60"></path>
+    <path d="M52 82 L52 94 L76 94 L76 82"></path>
+    <path d="M40 100 L88 100"></path>
+    <path d="M44 100 L44 106 M84 100 L84 106"></path>
+    <path d="M58 50 L62 56 L70 46"></path></g>
+</svg>

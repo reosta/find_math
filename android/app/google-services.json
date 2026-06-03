@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "138835682090",
+    "project_id": "findmath-b2787",
+    "storage_bucket": "findmath-b2787.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138835682090:android:0bf20fdc17cd2da2363453",
+        "android_client_info": {
+          "package_name": "com.bltztech.find_math"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "138835682090-kpavgdutuvcpkdrmkk1q3t7pchqm7rms.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bltztech.find_math",
+            "certificate_hash": "ac2801e4e52c653358bc07886725373950ca22f4"
+          }
+        },
+        {
+          "client_id": "138835682090-h35r66ukiu384vve50tnfg33lvpsuvpf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2jwEfc6eFe2Cp1K4qBHTBXgvLZVYzagY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "138835682090-h35r66ukiu384vve50tnfg33lvpsuvpf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "138835682090-5matvfn3ppf8mksc1tmlfjvkugoenij8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.bltztech.findMath"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

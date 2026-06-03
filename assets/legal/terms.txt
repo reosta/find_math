@@ -1,0 +1,107 @@
+<<<LANG:EN>>>
+Find Math — Terms of Service
+Last updated: 2026-06
+
+By installing or using Find Math ("the Application"), you accept these Terms of Service.
+
+1. License
+We grant you a non-exclusive, non-transferable, revocable license to use the Application for personal, non-commercial purposes. The license terminates automatically if you violate these Terms.
+
+2. Account and Username
+   • On first launch, you are asked to choose a 3–16 character username consisting of letters, digits, and underscores.
+   • We reserve the right to change or remove usernames that are abusive, obscene, impersonate another person or brand, or violate applicable laws — without prior notice.
+   • You may optionally link your anonymous account to a Google or Apple Sign-In account; linking is voluntary.
+   • You are responsible for the security of your account and for all activity carried out under it.
+   • You can delete your account at any time from in-app Settings → Account → Delete Account. Deletion is permanent and removes all cloud-stored data linked to your user ID.
+
+3. Gameplay Modes
+The Application offers multiple gameplay modes (24-game Classic, Daily Challenge, Combo Run, Practice, Flash Arithmetic, and a Review mode for previously failed puzzles). Mode availability and unlock thresholds may change between releases.
+
+4. User Conduct
+You agree not to:
+   • misuse, exploit, or attempt to reverse engineer the Application;
+   • use automated tools, bots, modified clients, or any technique that manipulates scores, leaderboard rankings, or in-app purchases;
+   • attempt to access other users' accounts or impersonate other users;
+   • use the Application for any unlawful, harassing, or harmful purpose.
+Violations may result in removal from the leaderboard, suspension of your account, or permanent account deletion.
+
+5. Advertising
+Unless you upgrade to premium, the Application displays third-party (Google AdMob) advertisements: interstitial, rewarded, and app-open formats. Rewarded ads are entirely opt-in and user-initiated. Responsibility for ad content lies with the relevant ad network.
+
+6. Purchases and Refunds
+In-app purchases (premium upgrade) are processed by Apple App Store or Google Play. Refunds are subject to the policies of those platforms — we do not issue refunds directly. The premium upgrade is a one-time non-consumable purchase tied to your store account; you can restore it on a new device through the store's standard restore flow or via the in-app "Restore Purchase" option.
+
+7. Intellectual Property
+All content, design, sketches, audio, and code in the Application are owned by us and protected by applicable intellectual property laws. Third-party fonts and icons are governed by their respective licenses.
+
+8. Disclaimer
+The Application is provided "as is" and "as available" without warranty of any kind, express or implied. We do not warrant that the Application will be error-free, uninterrupted, or that scores will always sync immediately. We are not liable for short-term outages of cloud infrastructure (Firebase), score sync delays, leaderboard inaccuracies caused by network issues, or data loss arising from such events.
+
+9. Limitation of Liability
+To the maximum extent permitted by law, our total liability for any claim arising out of or related to the Application is limited to the amount you have paid us in the twelve months preceding the claim (for free users, this amount is zero).
+
+10. Termination
+We reserve the right to suspend or terminate access for accounts violating these Terms at our sole discretion. To delete your account voluntarily, use Settings → Account → Delete Account.
+
+11. Changes to These Terms
+We may update these Terms from time to time. Continued use of the Application after the "Last updated" date constitutes acceptance of the revised Terms.
+
+12. Governing Law
+These Terms are governed by the laws of the Republic of Türkiye. Any disputes shall be resolved by the courts and enforcement offices of Istanbul.
+
+13. Contact
+For any questions: info@bltztech.com
+
+<<<LANG:TR>>>
+Find Math — Kullanım Koşulları
+Son güncelleme: 2026-06
+
+Find Math ("Uygulama") uygulamasını yükleyerek veya kullanarak işbu Kullanım Koşulları'nı kabul etmiş sayılırsınız.
+
+1. Lisans
+Size, Uygulamayı kişisel ve ticari olmayan amaçlarla kullanmanız için münhasır olmayan, devredilemez ve geri alınabilir bir lisans veriyoruz. Bu koşulları ihlal ettiğiniz takdirde lisans otomatik olarak sona erer.
+
+2. Hesap ve Kullanıcı Adı
+   • Uygulamayı ilk açtığınızda 3–16 karakterlik bir kullanıcı adı belirlemeniz istenir; yalnızca harf, rakam ve alt çizgi içerebilir.
+   • Hakaret içeren, müstehcen, başka kişi/marka kimliğine bürünen veya yasalara aykırı kullanıcı adlarını uyarmaksızın değiştirme veya silme hakkımız saklıdır.
+   • Anonim hesabınızı Google veya Apple Sign-In ile bağlayabilirsiniz; bağlama tamamen isteğe bağlıdır.
+   • Hesabınızın güvenliğinden ve hesabınız üzerinden gerçekleştirilen tüm faaliyetlerden siz sorumlusunuz.
+   • Hesabınızı istediğiniz zaman uygulama içinden Ayarlar → Hesap → Hesabı Sil yolundan silebilirsiniz. Silme işlemi kalıcıdır ve kullanıcı kimliğinize bağlı tüm bulut verisini kaldırır.
+
+3. Oyun Modları
+Uygulama birden fazla oyun modu sunar (24-game Klasik, Günün Sorusu, Zincir Modu, Antrenman, Flash Aritmetik ve daha önce kaybedilen puzzle'lar için Review modu). Mod erişilebilirliği ve kilit açma eşikleri sürümler arasında değişebilir.
+
+4. Kullanıcı Yükümlülükleri
+Şu davranışları yapmamayı kabul edersiniz:
+   • Uygulamayı kötüye kullanmak, sömürmek veya tersine mühendislik yapmaya çalışmak;
+   • Otomatize araçlar, botlar, modifiye edilmiş istemciler veya skor / sıralama / satın alım manipülasyonu yapan herhangi bir teknik kullanmak;
+   • Başkalarının hesaplarına erişmeye veya başka kullanıcıları taklit etmeye çalışmak;
+   • Uygulamayı hukuka aykırı, taciz edici veya zararlı amaçlarla kullanmak.
+İhlal halinde hesabınız sıralamadan kaldırılabilir, askıya alınabilir veya kalıcı olarak silinebilir.
+
+5. Reklamlar
+Uygulama, premium yükseltme yapılmadığı sürece üçüncü taraf (Google AdMob) reklamları içerir: geçiş, ödüllü ve uygulama açılış formatları. Ödüllü reklamlar tamamen isteğe bağlıdır ve kullanıcı tarafından tetiklenir. Reklam içeriklerinin sorumluluğu ilgili reklam ağına aittir.
+
+6. Satın Alımlar ve İade
+Uygulama içi satın alımlar (premium yükseltme) Apple App Store veya Google Play tarafından işlenir. İadeler bu platformların politikalarına tabidir; tarafımızca doğrudan iade yapılmaz. Premium yükseltme tek seferlik, tüketilmeyen bir satın alımdır ve mağaza hesabınıza bağlıdır; yeni cihazda mağazanın standart "geri yükle" akışıyla veya uygulama içi "Satın Almayı Geri Yükle" seçeneğiyle yeniden etkinleştirebilirsiniz. 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un dijital içerik istisnalarına dikkatinizi çekeriz.
+
+7. Fikri Mülkiyet
+Uygulamadaki tüm içerik, tasarım, sketch görseller, ses ve kod tarafımıza aittir ve yürürlükteki fikri mülkiyet hukuku ile korunmaktadır. Üçüncü taraf font ve ikonlar ilgili lisansları altındadır.
+
+8. Sorumluluk Reddi
+Uygulama "olduğu gibi" ve "mevcut haliyle" sunulur; açık veya zımni hiçbir garanti verilmez. Uygulamanın hatasız veya kesintisiz olacağını ya da skorların her zaman anında senkronize edileceğini garanti etmiyoruz. Bulut altyapısının (Firebase) kısa süreli kesintilerinden, skor senkronu gecikmelerinden, ağ sorunlarından kaynaklanan sıralama hatalarından veya bu olaylardan doğan veri kaybından sorumlu tutulamayız.
+
+9. Sorumluluk Sınırı
+Yürürlükteki hukukun izin verdiği azami ölçüde, Uygulamadan kaynaklanan veya Uygulamayla ilgili herhangi bir talep nedeniyle toplam sorumluluğumuz, talep tarihinden önceki on iki ay içinde bize ödediğiniz tutarla sınırlıdır (ücretsiz kullanıcılar için bu tutar sıfırdır).
+
+10. Fesih
+Kendi takdirimize bağlı olarak, kuralları ihlal eden hesapların erişimini askıya alma veya sonlandırma hakkını saklı tutarız. Hesabınızı kendi isteğinizle silmek için Ayarlar → Hesap → Hesabı Sil yolunu kullanabilirsiniz.
+
+11. Koşullarda Değişiklik
+İşbu koşulları zaman zaman güncelleyebiliriz. "Son güncelleme" tarihinden sonra Uygulamanın kullanımına devam etmeniz, güncellenen koşulların kabulü anlamına gelir.
+
+12. Uygulanacak Hukuk ve Yetkili Mahkeme
+İşbu koşullar Türkiye Cumhuriyeti hukukuna tabidir. Doğacak uyuşmazlıklarda İstanbul mahkemeleri ve icra daireleri yetkilidir.
+
+13. İletişim
+Sorularınız için: info@bltztech.com

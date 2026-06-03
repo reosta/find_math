@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>ads_play</title>
+  <defs>
+    <filter id="r" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="56"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" scale="1.6"></feDisplacementMap>
+    </filter>
+  </defs>
+  <g filter="url(#r)">
+    <circle cx="64" cy="64" r="44"></circle>
+    <path d="M54 44 L54 84 L86 64 Z" fill="currentColor" stroke-linejoin="round"></path>
+    <path d="M30 32 Q 64 24, 98 32" opacity="0.4" fill="none"></path>
+    <path d="M30 96 Q 64 104, 98 96" opacity="0.4" fill="none"></path></g>
+</svg>

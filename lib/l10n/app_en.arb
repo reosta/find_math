@@ -1,0 +1,360 @@
+{
+  "@@locale": "en",
+
+  "appName": "FindMath",
+  "@appName": { "description": "Application name (do not translate)" },
+
+  "appTagline": "head math game",
+  "@appTagline": { "description": "Subtitle shown under the logo" },
+
+  "navMenu": "menu",
+  "navCollection": "collection",
+  "navLeaderboard": "leaderboard",
+  "navSettings": "settings",
+
+  "playButton": "play",
+  "playAgainButton": "play again",
+  "menuButton": "menu",
+
+  "splashLoading": "sharpening the pencil...",
+
+  "lastGameLabel": "your last game",
+  "bestScoreLabel": "best: {score} ★",
+  "@bestScoreLabel": {
+    "description": "Best score with star",
+    "placeholders": { "score": { "type": "String" } }
+  },
+
+  "scoreLabel": "score",
+  "streakLabel": "streak",
+  "answerPlaceholder": "answer",
+
+  "gameTargetLabel": "target",
+  "gameExpressionPlaceholder": "build your expression",
+  "gameSubmitButton": "ok",
+  "gameHintLabel": "hint",
+  "gameSkipLabel": "skip",
+  "gameUseAllFour": "use all four numbers",
+  "gameHintReveal": "hint: {fragment}...",
+  "@gameHintReveal": {
+    "placeholders": { "fragment": { "type": "String" } }
+  },
+  "gameLivePreview": "= {value}",
+  "@gameLivePreview": {
+    "placeholders": { "value": { "type": "String" } }
+  },
+  "exitGameTitle": "exit game?",
+  "exitGameMessage": "your current run will end and your score will be saved.",
+  "exitGameConfirm": "exit",
+  "exitGameCancel": "keep playing",
+  "gameTimeUpDrain": "time's up! losing lives...",
+  "gameLiveResultLabel": "= {value}",
+  "@gameLiveResultLabel": { "placeholders": { "value": { "type": "String" } } },
+  "reviewModeTitle": "try again",
+  "reviewModeHint": "no timer · no lives lost",
+  "reviewModeSolved": "solved!",
+  "reviewModeSolvedHint": "nice — you got it.",
+  "reviewModeBackToMenu": "back to menu",
+  "resultSolveThisPuzzle": "solve your last puzzle",
+  "musicVolumeLabel": "menu music",
+  "menuWelcomeGreeting": "hi, welcome",
+  "menuWonBadge": "won",
+  "menuRecordLabel": "your record",
+  "menuNoRecordYet": "no record yet",
+  "premiumActiveLabel": "premium active",
+  "premiumActiveHint": "all ads removed, thank you!",
+  "premiumBuyButton": "remove ads {price}",
+  "@premiumBuyButton": { "placeholders": { "price": { "type": "String" } } },
+  "premiumBuyButtonNoPrice": "remove ads",
+  "premiumPurchaseSuccess": "purchase successful! ads disabled.",
+  "premiumPurchaseError": "purchase failed: {message}",
+  "@premiumPurchaseError": { "placeholders": { "message": { "type": "String" } } },
+  "premiumRestoreEmpty": "no purchases to restore.",
+  "premiumStoreUnavailable": "store currently unavailable.",
+  "notifFallbackName": "buddy",
+  "notifPromptTitle": "enable notifications?",
+  "notifPromptBody": "a small daily reminder at your chosen time. you can change it any time in settings.",
+  "notifPromptYes": "enable",
+  "notifPromptNo": "not now",
+  "notifAppTitle": "find math",
+  "notifDaily0": "{name}, your brain wants a workout",
+  "@notifDaily0": { "placeholders": { "name": { "type": "String" } } },
+  "notifDaily1": "5 minutes, one puzzle — {name}?",
+  "@notifDaily1": { "placeholders": { "name": { "type": "String" } } },
+  "notifDaily2": "{name}, your record is calling",
+  "@notifDaily2": { "placeholders": { "name": { "type": "String" } } },
+  "notifDaily3": "a coffee and a puzzle — {name}",
+  "@notifDaily3": { "placeholders": { "name": { "type": "String" } } },
+  "notifDaily4": "{name}, the numbers miss you",
+  "@notifDaily4": { "placeholders": { "name": { "type": "String" } } },
+  "notifDaily5": "the grid paper waits, {name}",
+  "@notifDaily5": { "placeholders": { "name": { "type": "String" } } },
+  "notifDaily6": "{name}, sharp mind, sharp puzzles",
+  "@notifDaily6": { "placeholders": { "name": { "type": "String" } } },
+  "notifDaily7": "{name}, today's challenge is ready",
+  "@notifDaily7": { "placeholders": { "name": { "type": "String" } } },
+  "notifStreak0": "{name}, the numbers miss you — it's been 3 days",
+  "@notifStreak0": { "placeholders": { "name": { "type": "String" } } },
+  "notifStreak1": "{name}, don't let your record gather dust",
+  "@notifStreak1": { "placeholders": { "name": { "type": "String" } } },
+  "notifStreak2": "{name}, come back — let's solve a few",
+  "@notifStreak2": { "placeholders": { "name": { "type": "String" } } },
+  "notifStreak3": "{name}, keep that brain sharp",
+  "@notifStreak3": { "placeholders": { "name": { "type": "String" } } },
+  "settingsNotificationsLabel": "notifications",
+  "settingsNotificationsTime": "time",
+  "commonDone": "done",
+  "leaderboardOfflineTitle": "you're offline",
+  "leaderboardOfflineHint": "connect to the internet to see the leaderboard. you can still keep playing.",
+  "tutorialIntroTitle": "welcome!",
+  "tutorialIntroBody": "welcome to find math. you'll use 4 numbers to reach a target. let's solve one together and learn the system.",
+  "tutorialIntroStart": "let's start",
+  "tutorialStepTap": "now tap {token}",
+  "@tutorialStepTap": { "placeholders": { "token": { "type": "String" } } },
+  "tutorialStepWrong": "you need to tap {token} now",
+  "@tutorialStepWrong": { "placeholders": { "token": { "type": "String" } } },
+  "tutorialSuccessTitle": "well done!",
+  "tutorialSuccessBody": "(1×2) + (4×3) = 14. multiplication runs before addition, parentheses group operations. you're ready!",
+  "tutorialSuccessGo": "go to menu",
+  "comboRunTitle": "combo run",
+  "comboRunHint": "1 wrong = game over",
+  "practiceTitle": "practice",
+  "practiceHint": "no pressure training",
+  "gameMilestone3": "nice!",
+  "gameMilestone5": "great!",
+  "gameMilestone10": "awesome!",
+  "gameMilestone15": "legendary!",
+  "gameMilestone20": "master!",
+  "gameHintDialogWatchAd": "watch ad",
+  "gameHintDialogSpendPoints": "spend 50 points",
+  "resultNearMiss": "{points} points away from your record — one more?",
+  "@resultNearMiss": { "placeholders": { "points": { "type": "String" } } },
+  "menuWelcomeGreetingNamed": "hi, {name}",
+  "@menuWelcomeGreetingNamed": { "placeholders": { "name": { "type": "String" } } },
+  "dailyChallengeTitle": "today's challenge",
+  "dailyChallengeAlreadyDone": "already solved today!",
+  "dailyChallengeNextIn": "in {time}",
+  "@dailyChallengeNextIn": { "placeholders": { "time": { "type": "String" } } },
+  "highScoreLabel": "best: {score} ★",
+  "@highScoreLabel": {
+    "placeholders": { "score": { "type": "String" } }
+  },
+  "noScoreYet": "no game yet",
+  "tutorialTitle": "how to play",
+  "tutorialStep1": "Reach the target number.",
+  "tutorialStep2": "Combine the 4 given numbers with +, −, ×, ÷ and parentheses.",
+  "tutorialStep3": "Each number can be used only once — and all four must be used.",
+  "tutorialStep4": "Correct → +score, +time, next puzzle. Wrong → −1 life.",
+  "tutorialStep5": "Tap the hint button to reveal a piece of the solution (−50 points).",
+  "tutorialGotIt": "got it",
+  "collectionEmptyTitle": "your collection is empty",
+  "collectionEmptyHint": "solve your first puzzle and start your collection!",
+  "collectionTotalSolved": "{count} solved",
+  "@collectionTotalSolved": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "collectionFilterAll": "all",
+  "rarityCommon": "common",
+  "rarityUncommon": "uncommon",
+  "rarityRare": "rare",
+  "rarityEpic": "epic",
+  "collectionDetailSolutions": "{count, plural, =1{1 solution} other{{count} solutions}}",
+  "@collectionDetailSolutions": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "collectionDetailSolvedAt": "solved on {date}",
+  "@collectionDetailSolvedAt": {
+    "placeholders": { "date": { "type": "String" } }
+  },
+  "collectionDetailExample": "example",
+  "collectionClose": "close",
+  "usernameTitle": "choose your username",
+  "usernameHint": "this name will appear on the leaderboard",
+  "usernameRules": "3–16 characters, letters/numbers/underscore",
+  "usernameInvalid": "invalid username",
+  "usernameContinue": "continue",
+  "usernameLabel": "username",
+  "usernameEdit": "edit",
+  "settingsAccountSignedInAs": "signed in as {provider}",
+  "@settingsAccountSignedInAs": {
+    "placeholders": { "provider": { "type": "String" } }
+  },
+  "settingsAccountSignOut": "sign out",
+  "providerGoogle": "Google",
+  "providerApple": "Apple",
+  "signInError": "couldn't sign in. try again later.",
+
+  "signInConflictTitle": "switch accounts?",
+  "signInConflictBody": "this {provider} account is already linked to other game progress. if you continue, your CURRENT progress (score, streak, collection) on this device will be lost and you'll switch to the other account.",
+  "@signInConflictBody": {
+    "placeholders": { "provider": { "type": "String" } }
+  },
+  "signInConflictKeep": "keep current",
+  "signInConflictReplace": "switch & lose progress",
+
+  "leaderboardLinkBannerTitle": "save your progress",
+  "leaderboardLinkBannerBody": "your score lives only on this device. link Google or Apple so you don't lose it.",
+  "leaderboardLinkBannerCta": "link",
+  "leaderboardLinkBannerDismiss": "later",
+
+  "highScoreLinkPromptTitle": "nice — new record!",
+  "highScoreLinkPromptBody": "your score is now on the leaderboard. link your account so it stays with you even if you change phones.",
+  "highScoreLinkPromptCta": "link account",
+  "highScoreLinkPromptDismiss": "not now",
+
+  "deleteAccountLabel": "delete account",
+  "deleteAccountConfirmTitle": "delete your account?",
+  "deleteAccountConfirmBodyAnon": "this device's score, streak, collection and username will be permanently erased. this can't be undone.",
+  "deleteAccountConfirmBodyLinked": "your account on {provider}, all scores, streak, collection and username will be permanently erased from this device and the leaderboard. this can't be undone.",
+  "@deleteAccountConfirmBodyLinked": {
+    "placeholders": { "provider": { "type": "String" } }
+  },
+  "deleteAccountConfirmCancel": "keep",
+  "deleteAccountConfirmDelete": "delete forever",
+
+  "deleteAccountReauthTitle": "verify it's you",
+  "deleteAccountReauthBody": "for your safety, sign in with {provider} once more before deleting.",
+  "@deleteAccountReauthBody": {
+    "placeholders": { "provider": { "type": "String" } }
+  },
+  "deleteAccountReauthContinue": "continue",
+
+  "deleteAccountError": "couldn't delete. check your connection and try again.",
+  "deleteAccountSuccess": "your account has been deleted.",
+
+  "cloudRestoredSnack": "previous progress restored from the cloud.",
+
+  "signInSuccessSnack": "signed in with {provider}.",
+  "@signInSuccessSnack": {
+    "placeholders": { "provider": { "type": "String" } }
+  },
+  "signInSuccessWithRestoreSnack": "signed in with {provider} — previous progress restored.",
+  "@signInSuccessWithRestoreSnack": {
+    "placeholders": { "provider": { "type": "String" } }
+  },
+
+  "connectingLoader": "connecting",
+
+  "usernameChangeUsedHint": "you've already changed your username once.",
+
+  "premiumPurchasingLoader": "processing payment",
+  "premiumRestoringLoader": "restoring purchases",
+  "premiumPurchaseSuccess": "ads removed — thank you!",
+  "premiumPendingSnack": "your purchase is awaiting approval. you'll be notified when it's ready.",
+  "premiumErrNetwork": "no connection. check your internet and try again.",
+  "premiumErrPayment": "payment couldn't be completed. check your card or billing settings.",
+  "premiumErrProductNotFound": "this purchase is temporarily unavailable. please try again later.",
+  "premiumErrNotAllowed": "in-app purchases are disabled for this account.",
+  "premiumErrUnknown": "something went wrong. please try again later.",
+
+  "flashTitle": "flash math",
+  "flashShortHint": "speed game",
+  "flashHintChipLabel": "hint",
+  "flashHintAdChipLabel": "watch ad",
+  "flashStageLabel": "stage {stage}",
+  "@flashStageLabel": {
+    "placeholders": { "stage": { "type": "int" } }
+  },
+  "flashStageBannerHint": "new difficulty!",
+  "leaderboardModeClassic": "classic",
+  "leaderboardModeFlash": "flash",
+  "menuRecordClassicLabel": "classic",
+  "menuRecordFlashLabel": "flash",
+  "flashComboLabel": "{count}× COMBO!",
+  "@flashComboLabel": {
+    "placeholders": { "count": { "type": "int" } }
+  },
+  "flashSpeedBonusLabel": "+{points} fast!",
+  "@flashSpeedBonusLabel": {
+    "placeholders": { "points": { "type": "int" } }
+  },
+  "flashGetReady": "get ready",
+  "flashRoundLabel": "round {round}",
+  "@flashRoundLabel": {
+    "placeholders": { "round": { "type": "int" } }
+  },
+  "flashScoreLabel": "score",
+  "flashEqualsPrompt": "= ?",
+  "flashGameOver": "game over",
+  "flashYourScore": "your score",
+  "flashBestScore": "best",
+  "flashPlayAgain": "play again",
+  "flashBackToMenu": "menu",
+  "flashNewBestBanner": "new record!",
+  "flashStatStage": "stage",
+  "flashStatRound": "rounds",
+  "flashStatStreak": "best streak",
+  "flashStatCorrect": "correct",
+  "flashStatWrong": "wrong",
+
+  "leaderboardEmptyTitle": "no scores yet",
+  "leaderboardEmptyHint": "be the first to score!",
+  "unlockAtScore": "unlocks at {score} ★",
+  "@unlockAtScore": {
+    "placeholders": { "score": { "type": "int" } }
+  },
+  "sectionDifficulty": "difficulty",
+  "difficultyEasy": "easy",
+  "difficultyMedium": "medium",
+  "difficultyHard": "hard",
+  "difficultyMaster": "master",
+  "pressBackAgainToExit": "press back again to exit",
+
+  "resultWonTitle": "well done!",
+  "resultLostTitle": "round over",
+  "correctLabel": "correct",
+  "wrongLabel": "wrong",
+  "bestStreakLabel": "longest streak",
+
+  "youSuffix": "  (you)",
+  "comingSoon": "— coming soon —",
+
+  "settingsTitle": "settings",
+  "sectionLanguage": "language",
+  "sectionAppearance": "appearance",
+  "sectionSoundHaptic": "sound and haptics",
+  "sectionAccount": "account",
+  "sectionPremium": "premium",
+  "sectionAbout": "about",
+
+  "languageTurkish": "Türkçe",
+  "languageEnglish": "English",
+  "languageSpanish": "Español",
+  "languageGerman": "Deutsch",
+  "languageFrench": "Français",
+  "languagePortuguese": "Português",
+  "languageRussian": "Русский",
+
+  "darkModeLabel": "dark mode",
+  "soundLabel": "sound",
+  "hapticLabel": "haptic",
+  "onLabel": "on",
+  "offLabel": "off",
+
+  "signInWithGoogle": "sign in with Google",
+  "signInWithApple": "sign in with Apple",
+  "accountDescription": "sign in to sync your scores and unlock cloud features",
+  "comingSoonBadge": "soon",
+
+  "premiumRemoveAds": "remove ads",
+  "premiumDescription": "support the developer and remove all ads",
+  "buyButton": "buy",
+  "restorePurchasesButton": "restore purchases",
+
+  "privacyPolicyLabel": "privacy policy",
+  "termsOfServiceLabel": "terms of service",
+  "rateUsLabel": "rate us",
+  "versionLabel": "version {version}",
+  "@versionLabel": {
+    "placeholders": { "version": { "type": "String" } }
+  },
+  "aboutLabel": "about",
+
+  "backLabel": "back",
+
+  "privacyPolicyTitle": "Privacy Policy",
+  "termsOfServiceTitle": "Terms of Service",
+
+  "aboutTitle": "About",
+  "aboutContent": "FindMath is a head-math game with a hand-drawn, paper-and-pencil aesthetic.\n\nIt is designed to be fun, fast, and approachable for all ages — from kids practicing arithmetic to adults sharpening their mental math.\n\nDeveloped with care. Thanks for playing."
+}

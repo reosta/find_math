@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>google</title>
+  <defs>
+    <filter id="r" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="42"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" scale="1.6"></feDisplacementMap>
+    </filter>
+  </defs>
+  <g filter="url(#r)">
+    <path d="M64 28 Q 42 28, 34 50 Q 30 64, 34 78 Q 42 100, 64 100 Q 86 100, 94 82 Q 98 72, 96 62 L64 62 L64 76 L82 76 Q 78 88, 64 88 Q 50 88, 46 74 Q 44 64, 46 54 Q 50 40, 64 40 Q 74 40, 80 46 L90 36 Q 80 28, 64 28 Z"></path>
+    <path d="M52 50 Q 60 44, 68 44" opacity="0.4" fill="none"></path></g>
+</svg>

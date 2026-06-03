@@ -1,0 +1,94 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Profil (username + cross-device flag'ler) — sadece sahibi yazar/okur/siler.
+    match /users/{userId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+                    && request.auth.uid == userId
+                    // Username yazılıyorsa format kontrolü; merge:true ile
+                    // sadece flag yazılıyorsa username field'ı dokunulmamış
+                    // olabilir (mevcut korunur).
+                    && (
+                         !('username' in request.resource.data) ||
+                         (request.resource.data.username is string
+                          && request.resource.data.username.size() >= 3
+                          && request.resource.data.username.size() <= 16
+                          && request.resource.data.username.matches('^[a-zA-Z0-9_]+$'))
+                       )
+                    // Cross-device flag'ler — sadece bool kabul.
+                    && (
+                         !('tutorialDone' in request.resource.data) ||
+                         request.resource.data.tutorialDone is bool
+                       )
+                    && (
+                         !('gameTutorialShown' in request.resource.data) ||
+                         request.resource.data.gameTutorialShown is bool
+                       )
+                    && (
+                         !('usernameChangedOnce' in request.resource.data) ||
+                         request.resource.data.usernameChangedOnce is bool
+                       );
+      // Hesap silme — KVKK/GDPR + App Store iOS 5.1.1 zorunluluğu.
+      allow delete: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Skor — herkes okur (leaderboard); sadece sahibi yazar; sanity caps.
+    // Tüm numeric field'lara üst sınır var; kötü niyetli client manipülasyonu
+    // leaderboard'u şişiremesin.
+    match /scores/{userId} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+                    && request.auth.uid == userId
+                    && request.resource.data.uid == userId
+                    && request.resource.data.username is string
+                    && request.resource.data.username.size() >= 3
+                    && request.resource.data.username.size() <= 16
+                    && request.resource.data.username.matches('^[a-zA-Z0-9_]+$')
+                    && (
+                         !('bestScore' in request.resource.data) ||
+                         (request.resource.data.bestScore is int
+                          && request.resource.data.bestScore >= 0
+                          && request.resource.data.bestScore <= 1000000)
+                       )
+                    && (
+                         !('bestStreak' in request.resource.data) ||
+                         (request.resource.data.bestStreak is int
+                          && request.resource.data.bestStreak >= 0
+                          && request.resource.data.bestStreak <= 1000)
+                       )
+                    && (
+                         !('totalGames' in request.resource.data) ||
+                         (request.resource.data.totalGames is int
+                          && request.resource.data.totalGames >= 0
+                          && request.resource.data.totalGames <= 100000)
+                       )
+                    && (
+                         !('totalCorrect' in request.resource.data) ||
+                         (request.resource.data.totalCorrect is int
+                          && request.resource.data.totalCorrect >= 0
+                          && request.resource.data.totalCorrect <= 1000000)
+                       )
+                    && (
+                         !('totalWrong' in request.resource.data) ||
+                         (request.resource.data.totalWrong is int
+                          && request.resource.data.totalWrong >= 0
+                          && request.resource.data.totalWrong <= 1000000)
+                       )
+                    // Flash Aritmetik en yüksek skor — classic ile aynı cap.
+                    && (
+                         !('bestFlashScore' in request.resource.data) ||
+                         (request.resource.data.bestFlashScore is int
+                          && request.resource.data.bestFlashScore >= 0
+                          && request.resource.data.bestFlashScore <= 1000000)
+                       );
+      // Hesap silme — KVKK/GDPR + App Store iOS 5.1.1 zorunluluğu.
+      allow delete: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Diğer her şey kapalı.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
